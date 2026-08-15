@@ -1,16 +1,17 @@
 import emailjs from "@emailjs/browser";
 
 
-const SERVICE_ID = "service_w979nw1";
+const SERVICE_ID =
+  import.meta.env.VITE_EMAILJS_SERVICE_ID;
 
 const USER_TEMPLATE_ID =
-  "template_nchkw6e";
+  import.meta.env.VITE_EMAILJS_USER_TEMPLATE_ID;
 
 const ADMIN_TEMPLATE_ID =
-  "template_34p0h29";
+  import.meta.env.VITE_EMAILJS_ADMIN_TEMPLATE_ID;
 
 const PUBLIC_KEY =
-  "rYxh5_iKmLL7VBxA9";
+  import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
 
 
 /*
